@@ -1,0 +1,10 @@
+# 可视化伴侣运行时产物
+.superpowers/
+
+# Node
+node_modules/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

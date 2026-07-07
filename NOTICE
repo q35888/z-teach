@@ -1,0 +1,19 @@
+z-teach
+=======
+
+Copyright (c) 2026 q35888. Licensed under the MIT License (see LICENSE).
+
+Third-Party Components
+---------------------
+
+The following files are derived from the obra/superpowers project
+(https://github.com/obra/superpowers), licensed under the MIT License:
+
+  scripts/start-server.sh
+  scripts/stop-server.sh
+  scripts/server.cjs
+  scripts/helper.js
+  scripts/frame-template.html
+  references/visual-companion.md
+
+  Copyright (c) obra. See https://github.com/obra/superpowers for details.
